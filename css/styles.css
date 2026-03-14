@@ -1,0 +1,84 @@
+/* Paleta de Colores: Azul Profundo (Fintech Standard) */
+:root {
+    --azul-profundo: #003366;  /* Color principal de recuadros y botones */
+    --azul-electrico: #00509d; /* Color para efectos de hover */
+    --celeste-suave: #e6f0ff;  /* Color de fondo para detalles */
+    --fondo-pagina: #f4f7fa;   /* Fondo general de la web */
+    --texto-oscuro: #1a1a1a;
+}
+
+body { 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    background-color: var(--fondo-pagina); 
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar { 
+    background-color: var(--azul-profundo) !important; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Recuadros (Cards) */
+.card { 
+    border-radius: 15px; 
+    border: none; 
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    background-color: #ffffff;
+}
+
+/* Recuadro de Saldo Principal */
+.card.bg-dark, .bg-primary {
+    background-color: var(--azul-profundo) !important;
+    color: #ffffff !important;
+}
+
+/* Botones */
+.btn-primary { 
+    background-color: var(--azul-profundo) !important; 
+    border: none !important;
+    padding: 12px 20px;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--azul-electrico) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 51, 102, 0.2);
+}
+
+.btn-outline-primary {
+    color: var(--azul-profundo);
+    border-color: var(--azul-profundo);
+    border-radius: 10px;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--azul-profundo);
+    color: white;
+}
+
+/* Inputs y Formularios */
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+    border-color: var(--azul-electrico);
+    box-shadow: 0 0 0 0.25rem rgba(0, 80, 157, 0.15);
+}
+
+/* Historial de Movimientos */
+.list-group-item {
+    border-left: none;
+    border-right: none;
+    padding: 15px 20px;
+}
+
+.text-success { color: #28a745 !important; } /* Verde para depósitos */
+.text-danger { color: #dc3545 !important; }  /* Rojo para transferencias */
